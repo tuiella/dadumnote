@@ -7,3 +7,9 @@
 - 문의: 이 저장소의 [Issues](https://github.com/tuiella/dadumnote/issues)
 
 이 저장소는 소개 페이지와 개인정보 처리방침만 담고 있습니다.
+
+## 저작권
+
+© 2026 Risarena. 모든 권리 보유(All rights reserved).
+
+이 저장소의 페이지와 이미지는 열람용으로 공개합니다. 허락 없이 복제, 수정, 재배포할 수 없습니다.
